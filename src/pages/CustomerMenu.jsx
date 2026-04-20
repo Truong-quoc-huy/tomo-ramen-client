@@ -10,7 +10,7 @@ import {
 const CustomerMenu = () => {
   const { tableSlug } = useParams(); 
   const navigate = useNavigate();
-  const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000';
+  const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://192.168.234.210:5000';
   
   const [products, setProducts] = useState([]);
   const [categories, setCategories] = useState([]);

@@ -19,7 +19,7 @@ const Tables = () => {
     status: 'Đang mở' 
   });
 
-const BASE_CUSTOMER_URL = "http://192.168.10.177:5173/customer";
+const BASE_CUSTOMER_URL = "http://192.168.234.210:5173/customer";
 
   const fetchTables = async () => {
     try {
